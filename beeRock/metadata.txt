@@ -1,0 +1,10 @@
+[general]
+name=beeRock
+qgisMinimumVersion=3.40
+description=Automatic recognition of rock outcrops from images in the map view, with forms, tables and SVG export
+about=Detects rock outcrop areas from orthophotos, drone and satellite/web imagery (excluding vegetation, water and man-made cover), creates a polygon layer with a data form, lasso tables and SVG export.
+version=0.5.3
+author=Mauro De Donatis
+email=
+tags=geology,outcrop,remote sensing,rock
+experimental=True
