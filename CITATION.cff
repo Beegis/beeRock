@@ -7,6 +7,7 @@ authors:
     given-names: "Mauro"
     affiliation: "Department of Pure and Applied Sciences (DiSPeA), University of Urbino Carlo Bo, Italy"
 version: "0.5.3"
+doi: "10.5281/zenodo.25481132"
 license: GPL-3.0-or-later
 repository-code: "https://github.com/Beegis/beeRock"
 url: "https://beegis.it"
