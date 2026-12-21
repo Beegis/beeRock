@@ -1,0 +1,28 @@
+{
+  "title": "beeRock: Recognition of rock outcrops from images in QGIS (BeeGis QGIS plugin)",
+  "description": "<p>beeRock detects rock outcrop areas from orthophotos, drone and satellite/web imagery shown in the map view (excluding vegetation, water and man-made cover) and creates a polygon layer with a data form, lasso tables and SVG export. It helps to plan field work before going out.</p><p>Part of BeeGis, a free suite of QGIS plugins for geological field mapping (https://beegis.it).</p>",
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "De Donatis, Mauro",
+      "affiliation": "Department of Pure and Applied Sciences (DiSPeA), University of Urbino Carlo Bo, Italy"
+    }
+  ],
+  "license": "GPL-3.0-or-later",
+  "keywords": [
+    "geology",
+    "outcrop",
+    "remote sensing",
+    "orthophoto",
+    "image analysis",
+    "field mapping",
+    "QGIS plugin"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://beegis.it",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    }
+  ]
+}
